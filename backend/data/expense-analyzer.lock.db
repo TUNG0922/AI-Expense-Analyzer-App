@@ -1,0 +1,6 @@
+#FileLock
+#Wed Aug 19 16:53:02 GMT+08:00 2026
+hostName=DESKTOP-OGQQ8F2.dlinkrouter.local
+id=1a01939512b461a4d39eeaa6ff93c8a471d0bb0432b
+method=file
+server=192.168.0.34\:60883
